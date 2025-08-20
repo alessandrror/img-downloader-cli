@@ -1,0 +1,18 @@
+[tool.black]
+line-length = 160
+target-version = ['py38']
+exclude = '''
+/(
+    \.venv
+  | old
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 160
+known_first_party = ["img-downloader"]
+multi_line_output = 3
+include_trailing_comma = true
